@@ -38,3 +38,22 @@ main {
     width: 266px;
     height: 475px;
 }
+
+#apps {
+    text-align: right;
+}
+
+img {
+    width: 50px;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.351);
+    margin: 10px;
+    box-sizing: border-box;
+}
+
+img:hover {
+    border:  2px solid white;
+    transform: translate( -3px, -3px);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.449);
+    transition: transform .35s;
+}
