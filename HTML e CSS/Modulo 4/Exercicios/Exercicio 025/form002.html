@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario 2</title>
+</head>
+
+<body>
+    <h1>Segundo formulário</h1>
+    <form action="dados.php" method="post">
+        <p>
+            <label for="inome">Qual o seu nome? </label>
+                <input type="text" name="nome" id="inome" required min="5" maxlength="15" size="35">
+        </p>
+        <p>
+            <label for="isen">Qual a sua senha? </label>
+                <input type="password" name="sen" id="isen" required>
+        </p>
+        <p>
+            <input type="submit" value="Entrar">
+            <input type="reset" value="Limpar">
+        </p>
+
+    </form>
+
+</body>
+
+</html>

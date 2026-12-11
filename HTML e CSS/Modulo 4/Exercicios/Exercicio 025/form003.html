@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario 003</title>
+</head>
+<body>
+    <h1>Novo formulario 003</h1>
+
+    <form action="cadastro.php" method="post" autocomplete="on">
+        <p>
+            <label for="inome">Qual o seu nome?</label>
+            <input type="text" name="nome" id="inome" required maxlength="30" placeholder="Nome Completo" autocomplete="name" size="35">
+        </p>
+        <p>
+            <label for="inasc">Quando você nasceu?</label>
+            <input type="date" name="nasc" id="inasc" required>
+        </p>
+        <p>
+            <label for="imedia">Qual a sua média? </label>
+            <input type="number" name="media" id="imedia" step="0.1" size="50" min="0" max="10" placeholder="0 a 10">
+        </p>
+        <p>
+            <label for="imes">Em que mês foi essa nota? </label>
+            <input type="month" name="mes" id="imes">
+        </p>
+        <p>
+            <input type="submit">
+            <input type="reset" value="Limpar">
+        </p>
+    </form>
+    
+</body>
+</html>
