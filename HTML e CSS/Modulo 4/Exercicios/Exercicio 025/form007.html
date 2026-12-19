@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario 007</title>
+</head>
+
+<body>
+    <h1>Formularios sem usar o input</h1>
+    <p>Bora que bora <br> Na metade do 4, ainda falta o 5, ams olha o quanto ja passou <br> Cara tenho medo de nao
+        decorar, td, mas isso é normal, muita coisa <br> Mas ir praticando, aprendendo e vamos que vamos, cada vez mais
+        tentar usar documentação e ir treinando o ingles <br> Só vamos, futuro ta ai</p>
+
+    <form action="cadastro.php" method="post">
+        <div>
+            <label for="iest">Selecione seu estado: </label>
+            <select name="estado" id="iest">
+                <optgroup label="Região Norte">
+                    <option value="AM">Amazonas</option>
+                    <option value="RR">Roraima</option>
+                    <option value="AC">Acre</option>
+                </optgroup>
+                <optgroup label="Região Nordeste">
+                    <option value="MA">Maranhão</option>
+                    <option value="PE">Pernambuco</option>
+                </optgroup>
+                <optgroup label="Região Sudeste">
+                    <option value="RJ">Rio de Janeiro</option>
+                    <option value="SP" selected>São Paulo</option>
+                    <option value="MG">Minas Gerais</option>
+                </optgroup>
+            </select>
+        </div>
+        <br>
+        <div>
+            <label for="iprof">Escolha a sua profissão</label>
+            <input type="text" name="profi" id="iprof" list="listaprof">
+            <datalist id="listaprof">
+                <option value="Professor">Professor</option>
+                <option value="Administrador">Administrador</option>
+                <option value="Desenvolvedor">Desenvolvedor</option>
+            </datalist>
+        </div>
+        <br>
+        <div>
+            <label for="imens">Deixe sua mensagem</label><br>
+            <textarea name="mens" id="imens" cols="30" rows="10"></textarea>
+        </div>
+        <br>
+        <div>Clique em <input type="reset" value="Limpar">, para limpar
+        </div>
+        <br>
+        <div>Clique em <input type="submit" value="Enviar">, para submeter o conteudo
+        </div>
+
+    </form>
+
+</body>
+
+</html>
