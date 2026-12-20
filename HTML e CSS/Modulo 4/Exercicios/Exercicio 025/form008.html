@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario 008</title>
+</head>
+<body>
+    <h1>Espero ser o ultimo formulario</h1>
+
+    <form action="cadastro.php" method="post">
+        <div>
+            <p>
+                <label for="num1">Primeiro numero: </label>
+                <input type="number" name="num" id="num1" min="0" max="50" required oninput="soma.innerHTML = Number(num1.value) + Number(num2.value)">
+                <br>
+                <label for="num2">Segundo numero: </label>
+                <input type="number" name="nume" id="num2" min="0" max="50" required oninput="soma.innerHTML = Number(num1.value) + Number(num2.value)">
+            </p>
+        </div>
+
+        <div>
+            <p>
+                <label for="soma">Soma</label>
+                <output id="soma">0</output>
+            </p>
+        </div>
+
+        <div>
+            <p>
+                <input type="reset" value="Limpar">
+                <input type="submit" value="Enviar">
+            </p>
+        </div>
+
+
+
+
+    </form>
+    
+</body>
+</html>
