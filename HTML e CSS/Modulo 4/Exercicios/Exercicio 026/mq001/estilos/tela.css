@@ -1,0 +1,46 @@
+@charset "UTF-8";
+
+/*Estilo para telas */
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+html {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1em;
+}
+
+header {
+    background-color: cyan;
+}
+
+header h1 {
+    text-align: center;
+}
+
+header menu {
+    background-color: aquamarine;
+}
+
+header menu ul {
+    text-align: right;
+}
+
+header menu ul li {
+    display: inline-block;
+    padding-right: 10px;
+    color: aliceblue;
+    background-color: darkcyan;
+}
+
+main article {
+    width: 450px;
+    display: block;
+    margin: auto;
+}
+
+main article h2 {
+    padding: 10px;
+}
