@@ -1,4 +1,70 @@
 @charset "UTF-8";
 
-/* Todas as demais midias*/
+/* Todas as demais midias
 
+ Typical Devices Breakpoints
+ ---------------------------
+ Pequenas Telas: Até 600px
+ Celulares: 600px a 768px
+ Tablets: 768px a 992px
+ Pc: 993px a 1199px
+ Grandes Telas: Acima de 1200px
+ */
+
+ /*Impressão*/
+ @media print {
+    * {
+        font-family: 'Courier New', Courier, monospace;
+    }
+    body {
+        background-image: url(../imagens/back-print.jpg);/*Não Funciona*/
+    }
+    main {
+        border: 2px solid black;
+    }
+    main h1 {
+        color: black;
+        text-shadow: none;
+    }
+    img#phone {display: none;}
+    img#pc {display: none;}
+    img#tablet {display: none;}
+    img#tv {display: none;}
+    img#print {display: block;}  
+ }
+
+ /*Tablets*/
+ @media  screen and (min-width: 768px) and (max-width: 992px) {
+    body {
+        background-image: url(../imagens/back-tablet.jpg);
+    }
+    img#phone {display: none;}
+    img#pc {display: none;}
+    img#tablet {display: block;}
+    img#tv {display: none;}
+    img#print {display: none;}    
+ }
+
+ /*Pc*/
+ @media screen and (min-width: 993px) and (max-width: 1199px){
+    body {
+        background-image: url(../imagens/back-pc.jpg);
+    }
+    img#phone {display: none;}
+    img#pc {display: block;}
+    img#tablet {display: none;}
+    img#tv {display: none;}
+    img#print {display: none;}     
+ }
+
+ /*Grandes Telas*/
+ @media screen and (min-width: 1200px){
+    body {
+        background-image: url(../imagens/back-tv.jpg);
+    }
+    img#phone {display: none;}
+    img#pc {display: none;}
+    img#tablet {display: none;}
+    img#tv {display: block;}
+    img#print {display: none;}  
+ }
