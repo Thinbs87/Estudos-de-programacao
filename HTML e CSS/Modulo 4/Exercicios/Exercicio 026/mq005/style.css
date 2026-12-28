@@ -76,8 +76,19 @@ article p {
     text-indent: 20px;
 }
 
-@media screen and (min-width: 700px) {
+@media screen and (min-width: 768px) {
     main {
-        width: 600px;
+        width: 768px;
+    }
+    #burguer {
+        display: none;
+    }
+
+    nav{
+        display: block;
+    }
+
+    li {
+        display: inline-block;
     }
 }
