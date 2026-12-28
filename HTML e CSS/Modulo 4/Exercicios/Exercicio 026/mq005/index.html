@@ -6,12 +6,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Media Query</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&icon_names=menu&display=block">
 </head>
 
 <body>
     <header>
         <h1>Site com Media Query</h1>
-        <nav>
+        <span id="burguer" class="material-symbols-outlined" onclick="clickMenu()">menu
+        </span>
+        <nav id="menus">
             <ul>
                 <li><a href="#">Opção 1</a></li>
                 <li><a href="#">Opção 2</a></li>
@@ -41,6 +45,15 @@
                 inventore!</p>
         </article>
     </main>
+    <script>
+        function clickMenu() {
+            if (menus.style.display == 'block'){
+                menus.style.display = 'none'
+            } else {
+                menus.style.display ='block'
+            }
+        }
+    </script>
 
 </body>
 
