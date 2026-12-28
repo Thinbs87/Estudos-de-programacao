@@ -21,31 +21,30 @@ header h1 {
     padding: 10px;
 }
 
-menu {
+nav {
     display: block;
 }
 
-menu ul {
+nav li {
     list-style: none;
 }
 
-menu a {
+nav a {
     display: block;
     padding: 10px;
     color: white;
     text-decoration: none;
     background-color: rgba(87, 87, 87);
     text-align: center;
-    margin: 0;
     border-top: 2px solid gray;
 }
 
-menu a:hover {
+nav a:hover {
     background-color: rgb(100, 100, 100);
 }
 
 main {
-    max-width: 90%vw;
+    max-width: 90vw;
     background-color: white;
     margin: auto;
     border-radius: 10px;
@@ -66,6 +65,5 @@ article p {
 @media screen and (min-width: 700px) {
     main {
         width: 600px;
-        margin: auto;
     }
 }
