@@ -38,6 +38,7 @@ section#login {
     border-radius: 20px;
     overflow: hidden;
     box-shadow: 0px 0px 15px #90FF4F;
+    transition: width 1s, height 1s;
 }
 
 section#login > div#imagem {
