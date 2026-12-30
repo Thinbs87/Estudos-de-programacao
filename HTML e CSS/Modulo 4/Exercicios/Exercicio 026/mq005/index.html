@@ -13,13 +13,14 @@
 <body onresize="mudoutamanho()">
     <header>
         <h1>Site com Media Query</h1>
-        <span id="burguer" class="material-symbols-outlined" onclick="clickMenu()">menu
-        </span>
+        <button id="burguer" aria-label="Menu de navegação" aria-controls="menus" class="material-symbols-outlined"
+            onclick="clickMenu()">menu
+        </button>
         <nav id="menus">
             <ul>
-                <li><a href="#">Opção 1</a></li>
-                <li><a href="#">Opção 2</a></li>
-                <li><a href="#">Opção 3</a></li>
+                <li><a href="#titu">Opção 1</a></li>
+                <li><a href="#p2">Opção 2</a></li>
+                <li><a href="#p3">Opção 3</a></li>
                 <li><a href="#">Opção 4</a></li>
                 <li><a href="#">Opção 5</a></li>
             </ul>
@@ -28,7 +29,7 @@
 
     <main>
         <article>
-            <h2>Testando Media Queries</h2>
+            <h2 id="titu">Testando Media Queries</h2>
             <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aspernatur tempore debitis quo vitae corrupti?
                 Blanditiis rerum ipsa esse asperiores modi rem culpa voluptatem minus quae? Reprehenderit, magnam!
                 Sapiente,
@@ -36,9 +37,9 @@
                 asperiores vitae ea impedit velit cumque! Culpa doloribus quisquam molestias nisi alias cumque debitis
                 harum
                 facere assumenda velit?</p>
-            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Minus quis veritatis alias est atque error
+            <p id="p2">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Minus quis veritatis alias est atque error
                 blanditiis ea. Veniam velit nulla rerum? Et maxime ipsum nam soluta culpa consequuntur! Quo, sed?</p>
-            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempora quibusdam quasi excepturi laboriosam
+            <p id="p3">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempora quibusdam quasi excepturi laboriosam
                 est
                 dolores facere eveniet. Eum beatae ducimus atque deleniti sequi omnis aperiam fugiat officiis, quam
                 porro
@@ -47,14 +48,14 @@
     </main>
     <script>
         function clickMenu() {
-            if (menus.style.display == 'block'){
+            if (menus.style.display == 'block') {
                 menus.style.display = 'none'
             } else {
-                menus.style.display ='block'
+                menus.style.display = 'block'
             }
         }
         function mudoutamanho() {
-            if (window.innerWidth >= 768){
+            if (window.innerWidth >= 768) {
                 menus.style.display = 'block'
             } else {
                 menus.style.display = 'none'
