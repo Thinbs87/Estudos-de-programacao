@@ -68,6 +68,10 @@ form > div.campo {
     margin: 10px 0px;
 }
 
+div.campo >i {
+    color: white;
+}
+
 div.campo > label {
     white-space: no-wrap;
 }
@@ -88,7 +92,7 @@ form > input[type=submit] {
     color: #570782;
     border: none;
     border-radius: 5px;
-    box-shadow: 0 0 7 #90FF4F;
+    box-shadow: 0 0 7px #90FF4F;
     cursor: pointer;
     margin-top: 7px;
 }
