@@ -43,4 +43,12 @@
         background-image: linear-gradient(to top, #1f4d04, #570782);
     }
 
+    section#login>div#formulario>h1 {
+        font-size: 2em;
+    }
+
+    section#login>div#formulario>p {
+        font-size: 1.5em;
+    }
+
 }
