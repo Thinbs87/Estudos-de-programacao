@@ -21,21 +21,21 @@
                 <h1>Login</h1>
                 <p>Seja bem vindo, digite seu login e senha</p>
                 <form action="login.php" method="post" autocomplete="on">
+                    <label for="ilogin">E-mail</label>
                     <div class="campo">
                         <span class="material-symbols-outlined">
                             person
                         </span>
                         <input type="email" name="login" id="ilogin" placeholder="Seu e-mail" autocomplete="email"
                             required>
-                        <label for="ilogin">E-mail</label>
                     </div>
+                    <label for="isenha">Senha</label>
                     <div class="campo">
                         <span class="material-symbols-outlined">
                             password
                         </span>
                         <input type="password" name="senha" id="isenha" placeholder="Digite sua senha"
                             autocomplete="current-password" required minlength="8">
-                        <label for="isenha">Senha</label>
                     </div>
                     <input type="submit" value="Entrar">
                     <a href="#" class="botao">Esqueci a senha</a>
