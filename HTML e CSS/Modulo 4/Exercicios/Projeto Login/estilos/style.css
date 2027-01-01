@@ -23,15 +23,14 @@ body, html {
 
 main {
     position: relative;
-    height: 100vh;
+    min-height: 100vh;
     width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 section#login {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
     background-color: white;
     width: 250px;
     height: 500px;
@@ -68,12 +67,12 @@ form > div.campo {
     margin: 10px 0px;
 }
 
-div.campo >i {
+div.campo > span {
     color: white;
 }
 
 div.campo > label {
-    white-space: no-wrap;
+    white-space: nowrap;
 }
 div.campo {
     display: flex;

@@ -1,6 +1,6 @@
 @charset "UTF-8";
 
-@media screen and (min-width: 768px) and (max-width: 992px) {
+@media screen and (min-width: 768px) {
     section#login {
         width: 90vw;
     }
@@ -23,9 +23,6 @@
 }
 
 @media screen and (min-width: 992px) {
-    section#login {
-        width: 950px;
-    }
 
     section#login>div#imagem {
         float: right;
@@ -37,10 +34,6 @@
         float: left;
         width: 50%;
 
-    }
-
-    body {
-        background-image: linear-gradient(to top, #1f4d04, #570782);
     }
 
     section#login>div#formulario>h1 {
