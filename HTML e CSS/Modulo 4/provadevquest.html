@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prova DevQuest</title>
+</head>
+<body>
+    <form action="cadastro.php" method="post">
+        <div>
+            <label for="inome">Nome Completo</label>
+            <input type="text" name="nome" id="inome" required>
+        </div>
+        <div>
+            <label for="iemail">E-mail</label>
+            <input type="email" name="email" id="iemail" required>
+        </div>
+        <div>
+            <label for="iidade">Idade</label>
+            <input type="number" name="idade" id="iidade" min="18" max="100">
+        </div>
+        <div><input type="submit" value="Enviar"></div>
+    </form>
+    
+</body>
+</html>
